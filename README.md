@@ -64,4 +64,4 @@
 /plugin install sudact@strigov-cc-plugins
 ```
 
-Текущая опубликованная версия в marketplace: `0.2.1`.
+Текущая опубликованная версия в marketplace: `0.3.0`.
